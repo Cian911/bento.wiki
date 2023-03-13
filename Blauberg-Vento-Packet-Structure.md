@@ -1,6 +1,6 @@
 # Packet Structure
 
-![Packet Structure](./images/packet-structure.png)
+![Packet Structure](https://i.imgur.com/dZS8F7P.png)
 
 `0xFD|0xFD` denote the beginning of the packet to be sent. This means the first two bytes in the code will look like `FDFD`, hence why this is predefined already.
 
